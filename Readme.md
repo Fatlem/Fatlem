@@ -12,7 +12,7 @@
         </p>
         <br>
         <p>
-          🌐 <a href="https://portofatlem.netlify.app"><b>portofatlem.netlify.app</b></a> &nbsp;|&nbsp; 
+          🌐 <a href="https://portofolio-fatlem.vercel.app"><b>portofatlem.netlify.app</b></a> &nbsp;|&nbsp; 
           💼 <a href="https://linkedin.com/in/your-profile"><b>LinkedIn</b></a> &nbsp;|&nbsp; 
           🐙 <a href="https://github.com/Fatlem"><b>@Fatlem</b></a> &nbsp;|&nbsp; 
           📍 <b>Indonesia</b>
